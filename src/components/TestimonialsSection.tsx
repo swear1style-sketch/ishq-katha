@@ -16,42 +16,42 @@ interface TestimonialItem {
 const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'pat-1',
-    patronName: 'Mahima Rathore',
-    patronTitle: 'Heritage Museum Curator',
-    city: 'Udaipur',
-    editionRef: 'Edition 014 / Sanganer Archive',
+    patronName: 'Rhea Mehra',
+    patronTitle: 'Product Designer',
+    city: 'Bengaluru',
+    editionRef: 'Edition 014 / Sanganer Daily',
     quote:
-      'True 60-count mulmul with museum-grade block registration. Even in Rajasthan heat, the voile lining feels weightless while holding an unmistakable couture silhouette.',
+      'Finally an ivory mulmul kurti that needs zero inner slip and actually has deep pockets for my phone and Metro card. Wore it straight from a client pitch to evening coffee.',
     productId: 'ik-sang-01',
   },
   {
     id: 'pat-2',
+    patronName: 'Kavya Sharma',
+    patronTitle: 'Literature Scholar',
+    city: 'New Delhi',
+    editionRef: 'Edition 021 / Campus & Fest',
+    quote:
+      'Saved up from my internship for Gulabi Noor and it was worth every rupee. The Chanderi glow looks regal without feeling heavy, and the voile lining kept me comfortable all day.',
+    productId: 'ik-gulabi-01',
+  },
+  {
+    id: 'pat-3',
     patronName: 'Ananya Singhania',
     patronTitle: 'Contemporary Art Director',
     city: 'Mumbai',
     editionRef: 'Edition 009 / Bagru Vat-Dye',
     quote:
-      'You recognize genuine mineral dabu immediately by the depth of the peacock teal. The French seams and shoulder cut rival pieces three times its price.',
+      'You recognize genuine mineral dabu immediately by the depth of the peacock teal. Zero colour bleed on cold home wash, and the tailoring rivals pieces twice its price.',
     productId: 'ik-bagru-01',
   },
   {
-    id: 'pat-3',
-    patronName: 'Devika Kapoor',
-    patronTitle: 'Principal Architect',
-    city: 'New Delhi',
-    editionRef: 'Edition 021 / Mehfil Gulabi',
-    quote:
-      'The exact sandstone rose of Jaipur at dusk—refined, understated, and never loud. Arrived numbered inside a hand-stamped muslin potli like a family heirloom.',
-    productId: 'ik-gulabi-01',
-  },
-  {
     id: 'pat-4',
-    patronName: 'Shruti Deshmukh',
-    patronTitle: 'Hindustani Classical Vocalist',
-    city: 'Bengaluru',
+    patronName: 'Mahima Rathore',
+    patronTitle: 'Heritage Museum Curator',
+    city: 'Udaipur',
     editionRef: 'Edition 006 / 16-Kali Reserve',
     quote:
-      'Sixteen hand-aligned kalis that move like liquid silk on stage. Having a 1.5-inch internal tailor margin proves this house builds garments meant to stay for decades.',
+      'Sixteen hand-aligned kalis that move like liquid silk. Having a 1.5-inch internal tailor margin proves this house builds garments meant to stay for decades.',
     productId: 'ik-bagru-02',
   },
 ];

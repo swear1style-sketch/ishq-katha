@@ -22,6 +22,9 @@ export interface KurtiProduct {
   artisanHours: number;
   editionLabel: string;
   fabric: string;
+  washTag: 'Easy Home Wash' | 'Dry Clean Only';
+  hasPockets: boolean;
+  kurtiLengthInches: number;
   craftTechnique: string;
   artisanVillage: string;
   paletteName: string;
@@ -35,6 +38,21 @@ export interface KurtiProduct {
   sizes: KurtiSize[];
 }
 
+export const SIZE_CHART_INCHES: {
+  size: KurtiSize;
+  bust: string;
+  waist: string;
+  hip: string;
+  length: string;
+}[] = [
+  { size: 'XS', bust: '34"', waist: '28"', hip: '37"', length: '44"' },
+  { size: 'S', bust: '36"', waist: '30"', hip: '39"', length: '44.5"' },
+  { size: 'M', bust: '38"', waist: '32"', hip: '41"', length: '45"' },
+  { size: 'L', bust: '40"', waist: '34"', hip: '43"', length: '45.5"' },
+  { size: 'XL', bust: '42"', waist: '36"', hip: '45"', length: '46"' },
+  { size: 'XXL', bust: '44"', waist: '38"', hip: '47"', length: '46"' },
+];
+
 export const CATEGORIES: CategoryMeta[] = [
   {
     id: 'sanganeri',
@@ -44,7 +62,7 @@ export const CATEGORIES: CategoryMeta[] = [
     description:
       'Airy pre-washed ivory cotton & silk-cotton stamped with hand-carved Sanganer floral blocks.',
     accentColor: '#C69C4D',
-    badgeText: 'Signature House Edit',
+    badgeText: 'Daily Office & Campus',
   },
   {
     id: 'bagru',
@@ -52,7 +70,7 @@ export const CATEGORIES: CategoryMeta[] = [
     hindiTag: 'बगरू दाबू',
     subtitle: 'Peacock Dabu & Mineral Dye',
     description:
-      'Heirloom peacock-teal and indigo kurtis crafted with Bagru black-clay dabu resist.',
+      'Colour-fast peacock-teal and indigo kurtis crafted with Bagru black-clay dabu resist.',
     accentColor: '#0E4B53',
     badgeText: 'Heritage Reserve',
   },
@@ -64,7 +82,7 @@ export const CATEGORIES: CategoryMeta[] = [
     description:
       'Luminous dusty-rose Chanderi lined in soft mulmul and finished with hand-tacked gota.',
     accentColor: '#E6B0B6',
-    badgeText: 'Palace Atelier',
+    badgeText: 'Festive & Farewell',
   },
 ];
 
@@ -80,6 +98,9 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     artisanHours: 24,
     editionLabel: 'Edition of 45',
     fabric: '60s Pure Mulmul (Voile Lined)',
+    washTag: 'Easy Home Wash',
+    hasPockets: true,
+    kurtiLengthInches: 45,
     craftTechnique: '4-Block Teakwood Hand Print',
     artisanVillage: 'Sanganer, Jaipur',
     paletteName: 'Warm Ivory & Peacock Teal',
@@ -87,10 +108,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     secondarySwatchHex: '#0E4B53',
     image: '/images/kurti-sanganeri-1.jpg',
     badge: 'House Icon',
-    shortNote: '60s pure mulmul stamped with 4-block teal booti & antique gota.',
+    shortNote: 'Breathable cotton-lined mulmul with 2 deep side pockets.',
     story:
-      'Stamped across 24 artisan hours by fifth-generation Sanganer printers and pre-washed for zero shrinkage. Fully lined in breathable cotton voile.',
-    careNote: 'Gentle cold hand wash separately. Dry in shade.',
+      'Stamped across 24 artisan hours by fifth-generation Sanganer printers and pre-washed for zero shrinkage. Fully lined in breathable cotton voile with two deep phone-friendly pockets.',
+    careNote: 'Easy cold home hand-wash separately in mild soap. Dry in shade.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
   },
   {
@@ -102,18 +123,21 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 3890,
     artisanHours: 28,
     editionLabel: 'Edition of 35',
-    fabric: 'Handspun Khadi Silk-Cotton',
+    fabric: 'Handspun Khadi Silk-Cotton (Opaque)',
+    washTag: 'Easy Home Wash',
+    hasPockets: true,
+    kurtiLengthInches: 45,
     craftTechnique: 'Fine Rekha Block Printing',
     artisanVillage: 'Sanganer, Jaipur',
     paletteName: 'Sand Ivory & Sage Teal',
     swatchHex: '#F3EBDC',
     secondarySwatchHex: '#166872',
     image: '/images/kurti-sanganeri-2.jpg',
-    badge: 'Atelier Archive',
-    shortNote: 'Handspun khadi silk-cotton with architectural Mughal jaali borders.',
+    badge: 'Office Favorite',
+    shortNote: 'Crisp khadi silk-cotton with Mughal borders & side pockets.',
     story:
-      'Tailored with clean French seams, concealed pockets, and a 1.5-inch inner seam allowance for effortless longevity.',
-    careNote: 'Dry clean first wash, then gentle cold hand wash.',
+      'Tailored with clean French seams, two concealed side pockets for phone/metro cards, and a 1.5-inch inner seam allowance.',
+    careNote: 'Gentle cold home wash or mild cycle. Steam lightly while damp.',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
   },
   {
@@ -125,7 +149,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 4290,
     artisanHours: 32,
     editionLabel: 'Edition of 30',
-    fabric: 'Pure Whisper Mulmul (Lined)',
+    fabric: 'Pure Whisper Mulmul (Voile Lined)',
+    washTag: 'Easy Home Wash',
+    hasPockets: true,
+    kurtiLengthInches: 46,
     craftTechnique: 'Hand-Block & Braided Jari Dori',
     artisanVillage: 'Amer Road Atelier, Jaipur',
     paletteName: 'Cream Ivory & Antique Jari',
@@ -133,10 +160,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     secondarySwatchHex: '#C69C4D',
     image: '/images/kurti-sanganeri-3.jpg',
     badge: 'Limited Loom',
-    shortNote: 'Wrapped court angrakha finished with hand-braided antique gold dori.',
+    shortNote: 'Wrapped angrakha with adjustable waist tie & cotton lining.',
     story:
-      'Cut in a fluid Rajputana court silhouette with adjustable wrap tie and full cotton-voile lining.',
-    careNote: 'Cold hand wash inside out; steam on low setting.',
+      'Cut in a fluid Rajputana court silhouette with adjustable wrap tie, side pocket, and full cotton-voile lining.',
+    careNote: 'Cold home hand-wash inside out; dry in shade.',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
   },
 
@@ -150,18 +177,21 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 3690,
     artisanHours: 30,
     editionLabel: 'Edition of 40',
-    fabric: 'Combed Bagru Cotton Cambric',
+    fabric: 'Bagru Cotton Cambric (Opaque, No Slip Needed)',
+    washTag: 'Easy Home Wash',
+    hasPockets: true,
+    kurtiLengthInches: 45,
     craftTechnique: 'Black-Clay Dabu & Vat Dye',
     artisanVillage: 'Bagru, Rajasthan',
     paletteName: 'Jaipur Peacock Teal & Ivory',
     swatchHex: '#0E4B53',
     secondarySwatchHex: '#FAF6EE',
     image: '/images/kurti-bagru-1.jpg',
-    badge: 'Royal Icon',
-    shortNote: 'Mineral peacock-teal vat dye with crisp ivory clay-resist motifs.',
+    badge: 'Daily Icon',
+    shortNote: 'Opaque Bagru cambric in peacock teal with 2 deep pockets.',
     story:
-      'Hand-resist printed using Bagru river clay and sun-cured across three natural dye immersions for enduring richness.',
-    careNote: 'Wash separately in cold water; dry inside-out in shade.',
+      'Hand-resist printed using Bagru river clay and colour-fixed across three natural dye washes—zero slip required and effortless for daily commute.',
+    careNote: 'Easy cold home wash separately; dry inside-out in shade.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
   },
   {
@@ -173,7 +203,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 4890,
     artisanHours: 40,
     editionLabel: 'Edition of 25',
-    fabric: 'Jaipuri Cotton-Silk (Lined)',
+    fabric: 'Jaipuri Cotton-Silk (Voile Lined)',
+    washTag: 'Dry Clean Only',
+    hasPockets: true,
+    kurtiLengthInches: 47,
     craftTechnique: '16-Kali Block & Zari Hem',
     artisanVillage: 'Bagru & Kaladera, Jaipur',
     paletteName: 'Deep Haveli Teal & Jari Gold',
@@ -181,10 +214,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     secondarySwatchHex: '#C69C4D',
     image: '/images/kurti-bagru-2.jpg',
     badge: 'Atelier Reserve',
-    shortNote: '16-panel hand-blocked kalidar flare edged in burnished zari.',
+    shortNote: '16-panel flowing flare with cotton lining & hidden pockets.',
     story:
-      'Each of the sixteen panels is individually aligned by hand so floral vines flow unbroken from shoulder to hem.',
-    careNote: 'Dry clean recommended to preserve metallic zari border.',
+      'Individually aligned kalidar panels create a weightless flare, complete with full cotton lining and deep side pockets.',
+    careNote: 'Dry clean recommended to preserve burnished zari border.',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
   },
   {
@@ -196,17 +229,20 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 3990,
     artisanHours: 26,
     editionLabel: 'Edition of 35',
-    fabric: 'Breathable Modal-Cotton Slub',
+    fabric: 'Modal-Cotton Slub (Opaque)',
+    washTag: 'Easy Home Wash',
+    hasPockets: true,
+    kurtiLengthInches: 44,
     craftTechnique: 'Resist Print & Kantha Yoke',
     artisanVillage: 'Bagru, Rajasthan',
     paletteName: 'Midnight Indigo & Slate Teal',
     swatchHex: '#12263A',
     secondarySwatchHex: '#166872',
     image: '/images/kurti-bagru-3.jpg',
-    shortNote: 'Midnight-indigo resist weave accented with hand-stitched kantha.',
+    shortNote: 'Wrinkle-easy modal-cotton with kantha yoke & pockets.',
     story:
-      'Supple modal-cotton drape engineered for effortless elegance through travel and studio days.',
-    careNote: 'Gentle cold wash with liquid detergent; dry flat.',
+      'Supple, travel-friendly modal-cotton drape engineered for long campus and office hours.',
+    careNote: 'Gentle cold home wash with liquid detergent; dry flat.',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
   },
 
@@ -221,16 +257,19 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     artisanHours: 36,
     editionLabel: 'Edition of 30',
     fabric: 'Chanderi Silk (Mulmul Lined)',
+    washTag: 'Dry Clean Only',
+    hasPockets: false,
+    kurtiLengthInches: 45,
     craftTechnique: 'Hand-Tacked Gota & Block Print',
     artisanVillage: 'Johari Bazaar, Jaipur',
     paletteName: 'Dusty Gulabi & Antique Gold',
     swatchHex: '#E6B0B6',
     secondarySwatchHex: '#C69C4D',
     image: '/images/kurti-gulabi-1.jpg',
-    badge: 'House Favorite',
-    shortNote: 'Rosewater Chanderi adorned with delicate hand-tacked gota patti.',
+    badge: 'Festive Favorite',
+    shortNote: 'Rosewater Chanderi fully lined in soft mulmul with gota.',
     story:
-      'Luminous Chanderi lined completely in unbleached organic mulmul for feather-light comfort without skin irritation.',
+      'Luminous Chanderi lined completely in unbleached organic mulmul so there is zero itch—perfect for campus fests, pujas, and celebrations.',
     careNote: 'Dry clean only; store folded in included muslin potli.',
     sizes: ['XS', 'S', 'M', 'L', 'XL'],
   },
@@ -243,7 +282,10 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     priceInr: 4690,
     artisanHours: 34,
     editionLabel: 'Edition of 30',
-    fabric: 'Tissue Chanderi & Mulmul Lining',
+    fabric: 'Tissue Chanderi (Mulmul Lined)',
+    washTag: 'Dry Clean Only',
+    hasPockets: true,
+    kurtiLengthInches: 44,
     craftTechnique: 'Rosewood Block & Zari Piping',
     artisanVillage: 'Jaipur Old City',
     paletteName: 'Blush Rose & Warm Ivory',
@@ -251,9 +293,9 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     secondarySwatchHex: '#FAF6EE',
     image: '/images/kurti-gulabi-2.jpg',
     badge: 'Palace Edit',
-    shortNote: 'Blush Chanderi tunic with keyhole collar & scalloped ivory cuffs.',
+    shortNote: 'Blush Chanderi tunic with scalloped cuffs & side pockets.',
     story:
-      'Woven with a quiet candlelight sheen that elevates effortless daytime attire into evening grace.',
+      'Subtle glow transitions cleanly from presentation mornings to evening dinners, lined in soft organic mulmul.',
     careNote: 'Dry clean recommended; steam gently from reverse.',
     sizes: ['XS', 'S', 'M', 'L', 'XL', 'XXL'],
   },
@@ -267,6 +309,9 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     artisanHours: 42,
     editionLabel: 'Edition of 20',
     fabric: 'Silk-Chanderi (Voile Lined)',
+    washTag: 'Dry Clean Only',
+    hasPockets: false,
+    kurtiLengthInches: 47,
     craftTechnique: 'Hand-Zari Marori Embroidery',
     artisanVillage: 'Jaipur Royal Craft Guild',
     paletteName: 'Heritage Rose & Burnished Gold',
@@ -274,9 +319,9 @@ export const KURTI_CATALOG: KurtiProduct[] = [
     secondarySwatchHex: '#C69C4D',
     image: '/images/kurti-gulabi-3.jpg',
     badge: 'Crown Archive',
-    shortNote: 'Heirloom blush kalidar featuring 42 hours of marori zari work.',
+    shortNote: 'Heirloom blush kalidar with 42 hrs of hand marori zari.',
     story:
-      'Our crown silhouette of the Mehfil Gulabi collection—hand-embroidered zari motifs finished with French seams.',
+      'Our crown silhouette of Mehfil Gulabi—hand-embroidered zari motifs finished with French seams and soft voile lining.',
     careNote: 'Dry clean only; preserve inside complimentary muslin potli.',
     sizes: ['S', 'M', 'L', 'XL'],
   },

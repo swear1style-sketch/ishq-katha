@@ -117,7 +117,7 @@ export function ProductCard({
             ) : (
               <>
                 <Plus className="w-3 h-3 text-[#DFC07D]" />
-                <span>Reserve M</span>
+                <span>Quick Add • M</span>
               </>
             )}
           </motion.button>

@@ -103,7 +103,10 @@ export function App() {
       <Navbar
         cartCount={cartCount}
         wishlistCount={wishlist.length}
-        onOpenCart={() => setCartOpen(true)}
+        onOpenCart={() => {
+          setToastMessage(null);
+          setCartOpen(true);
+        }}
         activeSection={activeSection}
       />
 
@@ -148,7 +151,7 @@ export function App() {
 
       {/* Floating Royal Silk Toast */}
       <AnimatePresence>
-        {toastMessage && (
+        {toastMessage && !cartOpen && (
           <motion.div
             initial={{ opacity: 0, y: 20, scale: 0.94 }}
             animate={{ opacity: 1, y: 0, scale: 1 }}

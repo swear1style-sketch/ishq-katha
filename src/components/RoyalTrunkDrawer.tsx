@@ -1,5 +1,16 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Minus, Plus, Trash2, Gift, Sparkles, CheckCircle2, ShoppingBag } from 'lucide-react';
+import {
+  X,
+  Minus,
+  Plus,
+  Trash2,
+  Gift,
+  Sparkles,
+  CheckCircle2,
+  ShoppingBag,
+  ShieldCheck,
+  Truck,
+} from 'lucide-react';
 import { useState } from 'react';
 import type { KurtiProduct, KurtiSize } from '../data/catalog';
 import { storeService } from '../services/storeService';
@@ -279,7 +290,19 @@ export function RoyalTrunkDrawer({
 
             {/* Footer Summary */}
             {items.length > 0 && !orderPlacedId && (
-              <div className="p-5 border-t border-[#C69C4D]/30 bg-[#F3EBDC]/90 space-y-3">
+              <div className="p-5 border-t border-[#C69C4D]/30 bg-[#F3EBDC]/95 space-y-3">
+                {/* Indian Buyer Delivery & Payment Clarity */}
+                <div className="rounded-xl bg-[#FAF6EE]/80 border border-[#C69C4D]/25 px-3.5 py-2.5 space-y-1.5 text-[11px] text-[#08232A]">
+                  <div className="flex items-center gap-2 font-medium">
+                    <Truck className="w-3.5 h-3.5 text-[#0E4B53]" />
+                    <span>Dispatches in 48 hrs • Est. Delivery 3–5 Days</span>
+                  </div>
+                  <div className="flex items-center gap-2 text-[#616768]">
+                    <ShieldCheck className="w-3.5 h-3.5 text-[#0E4B53]" />
+                    <span>UPI (GPay/PhonePe) • COD • 14-Day Return &amp; Exchange</span>
+                  </div>
+                </div>
+
                 <div className="flex justify-between text-xs text-[#616768]">
                   <span>Subtotal</span>
                   <span className="tabular-nums">{storeService.formatInr(subtotal)}</span>
