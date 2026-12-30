@@ -257,13 +257,13 @@ export function RoyalTrunkDrawer({
                     </span>
                   </button>
 
-                  {/* Promo Code */}
+                  {/* Privilege / Patron Code */}
                   <form onSubmit={handleApplyPromo} className="flex gap-2">
                     <input
                       type="text"
                       value={promoInput}
                       onChange={(e) => setPromoInput(e.target.value)}
-                      placeholder="Privilege code (try JAIPUR10)"
+                      placeholder="Patron Privilege Code (Optional)"
                       className="flex-1 rounded-full silk-card-recessed px-4 py-2.5 text-xs text-[#08232A] placeholder:text-[#616768] focus:outline-none focus:ring-1 focus:ring-[#0E4B53]"
                     />
                     <button

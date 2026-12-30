@@ -190,7 +190,7 @@ export function HeroSection() {
 
           {/* Subtle Instant-Trust Whisper Strip */}
           <p className="mt-4 text-[10px] sm:text-[10.5px] tracking-[0.14em] uppercase text-[#FAF6EE]/80 whitespace-normal sm:whitespace-nowrap">
-            Free Insured Shipping • 14-Day Exchange • Jaipur Certified
+            Johari Bazaar Atelier • Numbered Editions • Insured Jaipur Dispatch
           </p>
         </div>
 

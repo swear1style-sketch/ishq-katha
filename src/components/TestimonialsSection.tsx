@@ -1,15 +1,15 @@
 import { AnimatePresence, motion } from 'framer-motion';
-import { ChevronLeft, ChevronRight, Quote, Star, ArrowUpRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Quote, Award, ArrowUpRight } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import { KURTI_CATALOG, type KurtiProduct } from '../data/catalog';
 
 interface TestimonialItem {
   id: string;
   patronName: string;
+  patronTitle: string;
   city: string;
-  occasion: string;
+  editionRef: string;
   quote: string;
-  rating: number;
   productId: string;
 }
 
@@ -17,41 +17,41 @@ const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 'pat-1',
     patronName: 'Mahima Rathore',
+    patronTitle: 'Heritage Museum Curator',
     city: 'Udaipur',
-    occasion: 'Verified Buyer • Size M',
+    editionRef: 'Edition 014 / Sanganer Archive',
     quote:
-      'Cool 60s mulmul even in Rajasthan afternoons, and completely opaque with the cotton lining. Wore it to brunch and three friends asked for the brand name.',
-    rating: 5,
+      'True 60-count mulmul with museum-grade block registration. Even in Rajasthan heat, the voile lining feels weightless while holding an unmistakable couture silhouette.',
     productId: 'ik-sang-01',
   },
   {
     id: 'pat-2',
     patronName: 'Ananya Singhania',
+    patronTitle: 'Contemporary Art Director',
     city: 'Mumbai',
-    occasion: 'Verified Buyer • Size S',
+    editionRef: 'Edition 009 / Bagru Vat-Dye',
     quote:
-      'The Bagru teal hasn’t faded a bit after two cold washes, and the shoulder tailoring sits cleanly for long office days.',
-    rating: 5,
+      'You recognize genuine mineral dabu immediately by the depth of the peacock teal. The French seams and shoulder cut rival pieces three times its price.',
     productId: 'ik-bagru-01',
   },
   {
     id: 'pat-3',
     patronName: 'Devika Kapoor',
+    patronTitle: 'Principal Architect',
     city: 'New Delhi',
-    occasion: 'Verified Buyer • Size M',
+    editionRef: 'Edition 021 / Mehfil Gulabi',
     quote:
-      'Soft dusty gulabi shade that flatters without feeling loud. Arrived in 3 days wrapped in a lovely reusable Jaipur muslin potli.',
-    rating: 5,
+      'The exact sandstone rose of Jaipur at dusk—refined, understated, and never loud. Arrived numbered inside a hand-stamped muslin potli like a family heirloom.',
     productId: 'ik-gulabi-01',
   },
   {
     id: 'pat-4',
     patronName: 'Shruti Deshmukh',
+    patronTitle: 'Hindustani Classical Vocalist',
     city: 'Bengaluru',
-    occasion: 'Verified Buyer • Size L',
+    editionRef: 'Edition 006 / 16-Kali Reserve',
     quote:
-      'Beautiful 16-kali flare with zero heaviness. Having a 1.5-inch inner margin gave me peace of mind on the fit right out of the box.',
-    rating: 5,
+      'Sixteen hand-aligned kalis that move like liquid silk on stage. Having a 1.5-inch internal tailor margin proves this house builds garments meant to stay for decades.',
     productId: 'ik-bagru-02',
   },
 ];
@@ -66,7 +66,7 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
   useEffect(() => {
     const timer = window.setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % TESTIMONIALS.length);
-    }, 6500);
+    }, 6800);
     return () => window.clearInterval(timer);
   }, []);
 
@@ -98,11 +98,11 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
         >
           <div>
             <p className="text-[11px] tracking-[0.28em] uppercase text-[#0E4B53] font-semibold">
-              4.9 / 5 Rated • 450+ Verified Patrons
+              The Patron Registry • Private Collectors
             </p>
             <h2 className="mt-2 font-editorial text-3xl sm:text-5xl text-[#08232A]">
-              Worn &amp; Trusted{' '}
-              <span className="italic font-normal text-[#0E4B53]">Across India</span>
+              Worn by Discerning{' '}
+              <span className="italic font-normal text-[#0E4B53]">Wardrobes</span>
             </h2>
           </div>
 
@@ -143,16 +143,9 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
               {/* Quote & Patron Meta */}
               <div className="md:col-span-8 flex flex-col justify-between">
                 <div className="flex items-center justify-between gap-4">
-                  <div className="inline-flex items-center gap-1">
-                    {Array.from({ length: current.rating }).map((_, idx) => (
-                      <Star
-                        key={idx}
-                        className="w-3.5 h-3.5 fill-[#C69C4D] text-[#C69C4D]"
-                      />
-                    ))}
-                  </div>
-                  <span className="text-[10.5px] tracking-[0.2em] uppercase text-[#0E4B53] font-medium">
-                    {current.occasion}
+                  <span className="inline-flex items-center gap-1.5 text-[10.5px] tracking-[0.2em] uppercase text-[#C69C4D] font-semibold">
+                    <Award className="w-3.5 h-3.5" />
+                    <span>{current.editionRef}</span>
                   </span>
                 </div>
 
@@ -169,7 +162,7 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
                       {current.patronName}
                     </p>
                     <p className="text-xs text-[#616768]">
-                      Verified Patron • {current.city}
+                      {current.patronTitle} • {current.city}
                     </p>
                   </div>
 
@@ -208,13 +201,13 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
                   </div>
                   <div className="flex-1 min-w-0">
                     <span className="text-[10px] tracking-[0.18em] uppercase text-[#0E4B53] font-semibold">
-                      Featured Piece
+                      Archived Silhouette
                     </span>
                     <p className="font-serif-royal text-lg sm:text-xl text-[#08232A] leading-snug mt-0.5">
                       {wornProduct.name}
                     </p>
                     <span className="mt-2 inline-flex items-center gap-1 text-[11px] tracking-[0.14em] uppercase text-[#C69C4D] font-semibold group-hover:text-[#0E4B53] transition-colors">
-                      <span>Inspect Look</span>
+                      <span>Inspect Piece</span>
                       <ArrowUpRight className="w-3.5 h-3.5" />
                     </span>
                   </div>

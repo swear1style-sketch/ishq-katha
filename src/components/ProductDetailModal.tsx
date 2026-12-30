@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, ZoomIn, ZoomOut, Star, Heart, ShoppingBag, ChevronDown, ShieldCheck } from 'lucide-react';
+import { X, ZoomIn, ZoomOut, Heart, ShoppingBag, ChevronDown, ShieldCheck, Award } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import type { KurtiProduct, KurtiSize } from '../data/catalog';
 import { storeService } from '../services/storeService';
@@ -119,10 +119,9 @@ export function ProductDetailModal({
                   <span className="text-[11px] tracking-[0.22em] uppercase text-[#0E4B53] font-semibold">
                     {product.categoryLabel}
                   </span>
-                  <span className="inline-flex items-center gap-1 text-xs text-[#08232A] font-medium">
-                    <Star className="w-3.5 h-3.5 fill-[#C69C4D] text-[#C69C4D]" />
-                    <span>{product.rating.toFixed(1)}</span>
-                    <span className="text-[#616768]">({product.reviewsCount})</span>
+                  <span className="inline-flex items-center gap-1.5 text-[11px] tracking-[0.14em] uppercase text-[#08232A] font-semibold">
+                    <Award className="w-3.5 h-3.5 text-[#C69C4D]" />
+                    <span>{product.editionLabel}</span>
                   </span>
                 </div>
 
@@ -134,13 +133,8 @@ export function ProductDetailModal({
                   <span className="text-2xl font-semibold text-[#08232A] tabular-nums">
                     {storeService.formatInr(product.priceInr)}
                   </span>
-                  {product.originalPriceInr && (
-                    <span className="text-sm text-[#616768] line-through tabular-nums">
-                      {storeService.formatInr(product.originalPriceInr)}
-                    </span>
-                  )}
                   <span className="text-[11px] text-[#0E4B53] bg-[#F7E5E7] px-2.5 py-0.5 rounded-full font-medium">
-                    Incl. all taxes
+                    {product.artisanHours} Artisan Hours • Incl. All Taxes
                   </span>
                 </div>
 
@@ -298,13 +292,15 @@ export function ProductDetailModal({
                   className="flex-1 silk-pill-btn h-12 rounded-full text-xs tracking-[0.18em] uppercase font-semibold inline-flex items-center justify-center gap-2.5 cursor-pointer"
                 >
                   <ShoppingBag className="w-4 h-4 text-[#DFC07D]" />
-                  <span>Add Size {selectedSize} to Trunk</span>
+                  <span>
+                    Reserve Size {selectedSize} — {storeService.formatInr(product.priceInr)}
+                  </span>
                 </motion.button>
               </div>
 
               <p className="mt-3 text-[11px] text-[#616768] inline-flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#0E4B53]" />
-                <span>Complimentary pan-India insured dispatch from Jaipur.</span>
+                <span>Includes Certificate of Jaipur Provenance &amp; Muslin Potli.</span>
               </p>
             </div>
           </motion.div>

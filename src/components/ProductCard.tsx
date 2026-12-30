@@ -117,7 +117,7 @@ export function ProductCard({
             ) : (
               <>
                 <Plus className="w-3 h-3 text-[#DFC07D]" />
-                <span>Add M</span>
+                <span>Reserve M</span>
               </>
             )}
           </motion.button>
@@ -153,19 +153,17 @@ export function ProductCard({
           </p>
         </div>
 
-        <div className="mt-3.5 pt-2.5 border-t border-[#C69C4D]/20 flex items-baseline justify-between">
+        <div className="mt-3.5 pt-2.5 border-t border-[#C69C4D]/20 flex items-baseline justify-between gap-2">
           <div className="flex items-baseline gap-2">
             <span className="text-base font-semibold text-[#08232A] tabular-nums">
               {storeService.formatInr(product.priceInr)}
             </span>
-            {product.originalPriceInr && (
-              <span className="text-xs text-[#616768] line-through tabular-nums">
-                {storeService.formatInr(product.originalPriceInr)}
-              </span>
-            )}
+            <span className="text-[10px] tracking-[0.1em] uppercase text-[#0E4B53]/85 font-medium">
+              • {product.artisanHours} Hrs Craft
+            </span>
           </div>
-          <span className="text-[10px] tracking-[0.12em] uppercase text-[#C69C4D] font-medium">
-            {product.sizes.length} Sizes
+          <span className="text-[10px] tracking-[0.12em] uppercase text-[#C69C4D] font-semibold">
+            {product.editionLabel}
           </span>
         </div>
       </div>

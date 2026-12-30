@@ -23,8 +23,8 @@ export function Footer() {
             इश्क़ कथा • जयपुर की शाही विरासत
           </p>
           <p className="mt-4 text-xs sm:text-sm text-[#616768] leading-relaxed max-w-sm">
-            Pre-washed, cotton-lined Jaipur kurtis crafted with Sanganer and Bagru
-            artisan guilds. Free pan-India shipping &amp; 14-day exchanges.
+            A heritage Jaipur atelier crafting small-batch Sanganeri, Bagru, and Chanderi
+            kurtis—hand-numbered, lined in pure voile, and dispatched in keepsake muslin.
           </p>
         </div>
 
