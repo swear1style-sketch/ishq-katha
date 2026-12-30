@@ -33,12 +33,10 @@ export function CraftExplorer({ onSelectCategory }: CraftExplorerProps) {
             Three Royal Editions • Nine Heirlooms
           </p>
           <h2 className="mt-2 font-serif-royal text-3xl sm:text-5xl text-[#08232A]">
-            The Royal Heritage of{' '}
-            <span className="italic text-[#0E4B53]">Jaipur Craft</span>
+            Three Authentic <span className="italic text-[#0E4B53]">Jaipur Lineages</span>
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-[#616768]">
-            Select a craft lineage below to preview the carved block philosophy and palette
-            behind our three signature collections.
+          <p className="mt-2.5 text-xs sm:text-sm text-[#616768]">
+            Hand-carved wooden blocks, natural mineral dyes, and breathable cotton linings.
           </p>
         </motion.div>
 

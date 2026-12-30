@@ -53,9 +53,9 @@ export function CatalogSection({
             </h2>
           </div>
 
-          <p className="max-w-md text-xs sm:text-sm text-[#616768] leading-relaxed">
-            Nine small-batch silhouettes spanning Sanganeri daily mulmul, Bagru peacock-teal
-            dabu, and rose-tinted Chanderi. Tap any piece for fabric craft details.
+          <p className="max-w-sm text-xs sm:text-sm text-[#616768] leading-relaxed">
+            Nine cotton-lined daily royal kurtis. Tap any silhouette for fabric specs,
+            sizing, and care.
           </p>
         </motion.div>
 

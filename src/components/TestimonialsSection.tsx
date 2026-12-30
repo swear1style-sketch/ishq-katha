@@ -18,19 +18,19 @@ const TESTIMONIALS: TestimonialItem[] = [
     id: 'pat-1',
     patronName: 'Mahima Rathore',
     city: 'Udaipur',
-    occasion: 'Heritage Courtyard Brunch',
+    occasion: 'Verified Buyer • Size M',
     quote:
-      'The 60s mulmul feels like a breath of morning air in Rajasthan heat, yet the Sanganeri block border and antique gota give it the poise of a palace heirloom. Three friends asked where I found it before dessert arrived.',
+      'Cool 60s mulmul even in Rajasthan afternoons, and completely opaque with the cotton lining. Wore it to brunch and three friends asked for the brand name.',
     rating: 5,
     productId: 'ik-sang-01',
   },
   {
     id: 'pat-2',
     patronName: 'Ananya Singhania',
-    city: 'South Mumbai',
-    occasion: 'Art Gallery Preview & Daily Workwear',
+    city: 'Mumbai',
+    occasion: 'Verified Buyer • Size S',
     quote:
-      'You can immediately tell the Bagru teal is real mineral vat-dye — the depth of colour in natural light is extraordinary. Tailoring around the shoulders is crisp without ever feeling stiff.',
+      'The Bagru teal hasn’t faded a bit after two cold washes, and the shoulder tailoring sits cleanly for long office days.',
     rating: 5,
     productId: 'ik-bagru-01',
   },
@@ -38,9 +38,9 @@ const TESTIMONIALS: TestimonialItem[] = [
     id: 'pat-3',
     patronName: 'Devika Kapoor',
     city: 'New Delhi',
-    occasion: 'Intimate Evening Mehfil',
+    occasion: 'Verified Buyer • Size M',
     quote:
-      'I rarely wear pink, but Mehfil Gulabi is the exact dusty sandstone rose of Jaipur at dusk. Arrived wrapped in a fragrant hand-stamped muslin potli — truly feels like opening a royal keepsake.',
+      'Soft dusty gulabi shade that flatters without feeling loud. Arrived in 3 days wrapped in a lovely reusable Jaipur muslin potli.',
     rating: 5,
     productId: 'ik-gulabi-01',
   },
@@ -48,9 +48,9 @@ const TESTIMONIALS: TestimonialItem[] = [
     id: 'pat-4',
     patronName: 'Shruti Deshmukh',
     city: 'Bengaluru',
-    occasion: 'Festive Family Gathering',
+    occasion: 'Verified Buyer • Size L',
     quote:
-      'The 16-kali flare on the Jharokha Teal Anarkali moves like liquid silk. Having a generous inner tailoring margin and soft cotton voile lining makes it wearable from noon through midnight.',
+      'Beautiful 16-kali flare with zero heaviness. Having a 1.5-inch inner margin gave me peace of mind on the fit right out of the box.',
     rating: 5,
     productId: 'ik-bagru-02',
   },
@@ -98,10 +98,10 @@ export function TestimonialsSection({ onSelectProduct }: TestimonialsSectionProp
         >
           <div>
             <p className="text-[11px] tracking-[0.28em] uppercase text-[#0E4B53] font-semibold">
-              Patrons&apos; Chronicles • Verified Wardrobe Stories
+              4.9 / 5 Rated • 450+ Verified Patrons
             </p>
             <h2 className="mt-2 font-editorial text-3xl sm:text-5xl text-[#08232A]">
-              Worn &amp; Cherished{' '}
+              Worn &amp; Trusted{' '}
               <span className="italic font-normal text-[#0E4B53]">Across India</span>
             </h2>
           </div>

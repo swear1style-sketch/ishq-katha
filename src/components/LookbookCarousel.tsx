@@ -46,9 +46,8 @@ export function LookbookCarousel({ onSelectProduct }: LookbookCarouselProps) {
             </h2>
           </div>
 
-          <p className="text-xs sm:text-sm text-[#FAF6EE]/70 max-w-sm">
-            Swipe through our Jaipur campaign portraits. Tap any look to inspect the weave
-            and reserve your size.
+          <p className="text-xs sm:text-sm text-[#FAF6EE]/75 max-w-xs">
+            Real daylight portraits. Tap any kurti to inspect weave &amp; sizing.
           </p>
         </div>
 

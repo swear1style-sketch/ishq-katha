@@ -4,20 +4,20 @@ import { useState } from 'react';
 
 const FAQS = [
   {
-    q: 'Are your Sanganeri and Bagru prints truly hand-block stamped?',
-    a: 'Yes. Every Ishq Katha kurti is hand-printed in small batches by Chhipa artisan families in Sanganer and Bagru, Jaipur using carved sheesham/teakwood blocks. Subtle variations in block alignment are the hallmark of authentic handcraft.',
+    q: 'Are the kurtis sheer or lined?',
+    a: 'All ivory mulmul and Chanderi styles include a breathable 100% cotton-voile lining so they stay completely opaque and comfortable all day.',
   },
   {
-    q: 'How should I choose my size for daily comfort?',
-    a: 'Our silhouettes are cut for refined Indian ease — neither boxy nor clinging. Choose your true bust size; every kurti also carries a 1.5-inch inner seam margin should you ever wish for bespoke local adjustment.',
+    q: 'Will natural Bagru dyes fade or shrink?',
+    a: 'Every piece is pre-washed and colour-fixed in Jaipur before stitching. Wash separately in cold water and dry in shade to preserve natural dye depth.',
   },
   {
-    q: 'Will natural indigo or teal Bagru dyes bleed during wash?',
-    a: 'We pre-wash our mulmul and cambric pieces in Jaipur mineral fixatives. For Bagru indigo and peacock-teal pieces, wash separately in cold water with mild liquid soap and dry inside-out in shade.',
+    q: 'How does sizing work, and is alteration possible?',
+    a: 'Follow your true bust measurement for an easy, breathable Indian fit. Each kurti includes a 1.5-inch inner seam allowance for quick local adjustments.',
   },
   {
-    q: 'How long does dispatch from Jaipur take, and do you offer exchanges?',
-    a: 'Ready-to-ship royal kurtis dispatch from our Johari Bazaar atelier within 48 hours via insured express courier (3–5 business days across India), with complimentary 14-day size exchanges.',
+    q: 'What are delivery timelines and exchange rules?',
+    a: 'Orders dispatch from Jaipur within 48 hours via free insured shipping (3–5 days across India), backed by complimentary 14-day size exchanges.',
   },
 ];
 

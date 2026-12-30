@@ -23,8 +23,8 @@ export function Footer() {
             इश्क़ कथा • जयपुर की शाही विरासत
           </p>
           <p className="mt-4 text-xs sm:text-sm text-[#616768] leading-relaxed max-w-sm">
-            A royal Jaipur house celebrating everyday femininity through hand-carved
-            Sanganeri blocks, Bagru dabu mud-resist, and soft gulabi Chanderi drapes.
+            Pre-washed, cotton-lined Jaipur kurtis crafted with Sanganer and Bagru
+            artisan guilds. Free pan-India shipping &amp; 14-day exchanges.
           </p>
         </div>
 

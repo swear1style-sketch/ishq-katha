@@ -21,10 +21,10 @@ const HERO_SLIDES: HeroSlide[] = [
     image: '/images/hero-maharani.jpg',
     objectPos: 'object-[50%_10%] md:object-[64%_12%]',
     chapter: '01 / Sanganer Court',
-    location: 'Jaipur • 60s Mulmul',
+    location: 'Pre-Washed 60s Mulmul',
     headlineTop: 'Royal Jaipur,',
     headlineItalic: 'Worn Daily.',
-    subtitle: 'Hand-blocked ivory kurtis tailored for sunlit mornings and palace evenings.',
+    subtitle: '100% pure cotton-lined kurtis. Dispatched from Jaipur in 48 hours.',
     tone: '#DFC07D',
   },
   {
@@ -32,10 +32,10 @@ const HERO_SLIDES: HeroSlide[] = [
     image: '/images/kurti-bagru-2.jpg',
     objectPos: 'object-[50%_8%] md:object-[62%_12%]',
     chapter: '02 / Bagru Dabu',
-    location: 'Peacock Teal & Indigo',
+    location: 'Natural Mineral Vat Dye',
     headlineTop: 'Peacock Silks,',
     headlineItalic: 'Carved in Clay.',
-    subtitle: 'Mineral vat-dyed anarkalis and straight cuts stamped by master chhipas.',
+    subtitle: 'Colour-fast Bagru indigo & teal stamped by master chhipas.',
     tone: '#87D1D6',
   },
   {
@@ -43,10 +43,10 @@ const HERO_SLIDES: HeroSlide[] = [
     image: '/images/kurti-gulabi-1.jpg',
     objectPos: 'object-[50%_10%] md:object-[64%_14%]',
     chapter: '03 / Mehfil Gulabi',
-    location: 'Rose Chanderi & Gota',
+    location: 'Mulmul-Lined Chanderi',
     headlineTop: 'Dusk in Pink,',
     headlineItalic: 'Kissed with Zari.',
-    subtitle: 'Whisper-light rosewater Chanderi finished with hand-beaten gota patti.',
+    subtitle: 'Breathable rose Chanderi finished with hand-tacked gota patti.',
     tone: '#E6B0B6',
   },
 ];
@@ -166,7 +166,7 @@ export function HeroSection() {
           </AnimatePresence>
 
           {/* Refined CTAs */}
-          <div className="mt-5 sm:mt-7 flex flex-wrap items-center gap-3">
+          <div className="mt-5 sm:mt-6 flex flex-wrap items-center gap-3">
             <motion.a
               href="#catalog"
               whileHover={{ scale: 1.03 }}
@@ -187,6 +187,11 @@ export function HeroSection() {
               <ChevronRight className="w-3.5 h-3.5 text-[#DFC07D]" />
             </motion.a>
           </div>
+
+          {/* Subtle Instant-Trust Whisper Strip */}
+          <p className="mt-4 text-[10px] sm:text-[10.5px] tracking-[0.14em] uppercase text-[#FAF6EE]/80 whitespace-normal sm:whitespace-nowrap">
+            Free Insured Shipping • 14-Day Exchange • Jaipur Certified
+          </p>
         </div>
 
         {/* Interactive Chapter Switcher with Live CSS Progress Track */}

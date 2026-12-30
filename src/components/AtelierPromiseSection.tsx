@@ -5,23 +5,23 @@ import { useState } from 'react';
 const PROMISES = [
   {
     icon: Feather,
-    title: '60s Mulmul & Chanderi',
-    desc: 'Pre-washed breathable weaves lined in soft cotton voile for effortless Indian summers.',
+    title: 'Zero-Sheer Mulmul Lining',
+    desc: '100% pure 60s mulmul & Chanderi, pre-washed and cotton-lined for cool breathability.',
   },
   {
     icon: Award,
-    title: 'Master Chhipa Guild',
-    desc: 'Every floral motif is hand-stamped in Sanganer and Bagru using seasoned teakwood blocks.',
+    title: 'Certified Jaipur Craft',
+    desc: 'Hand-stamped in Sanganer & Bagru by fifth-generation Chhipa artisan families.',
   },
   {
     icon: Scissors,
     title: '1.5-Inch Tailor Margin',
-    desc: 'Thoughtful inner seam allowance inside every kurti so your fit evolves gracefully with you.',
+    desc: 'Generous inner seam allowance inside every kurti for effortless fit adjustments.',
   },
   {
     icon: Gift,
-    title: 'Jaipur Potli Keepsake',
-    desc: 'Arrives wrapped in our signature hand-stamped muslin potli with cedar-petal care card.',
+    title: '48-Hr Dispatch & Exchange',
+    desc: 'Free insured shipping across India with complimentary 14-day size exchanges.',
   },
 ];
 
@@ -29,25 +29,25 @@ const STYLING_MOODS = [
   {
     id: 'morning',
     label: 'Morning Darbar',
-    time: '09:00 AM • Sunlit Daily',
+    time: 'Sunlit Daily',
     kurti: 'Sanganeri Ivory Straight Kurti',
-    pairing: 'Pair with raw-ivory cigarette pants, silver ghungroo jhumkas, and tan leather mojris.',
+    pairing: 'Pair with ivory cotton pants, silver jhumkas, and tan leather mojris.',
     palette: ['#FAF6EE', '#0E4B53', '#C69C4D'],
   },
   {
     id: 'work',
     label: 'Courtyard Studio',
-    time: '02:00 PM • Poised Workwear',
+    time: 'Workday Grace',
     kurti: 'Bagru Peacock Dabu Kurti',
-    pairing: 'Style with crisp linen culottes, hammered brass cuffs, and a handwoven silk stole.',
+    pairing: 'Style with crisp linen culottes, brass cuffs, and a light woven stole.',
     palette: ['#0E4B53', '#12263A', '#EFE6D5'],
   },
   {
     id: 'mehfil',
     label: 'Candlelight Mehfil',
-    time: '07:30 PM • Festive Light',
+    time: 'Festive Light',
     kurti: 'Mehfil Gulabi Gota Kalidar',
-    pairing: 'Elevate with sheer organza dupatta, kundan chandbalis, and rose-gold embroidered juttis.',
+    pairing: 'Wear with sheer organza dupatta, kundan chandbalis, and rose-gold juttis.',
     palette: ['#E6B0B6', '#C69C4D', '#FAF6EE'],
   },
 ];
